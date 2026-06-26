@@ -1,6 +1,6 @@
-# 🌳 Tree2Equation
+# 🌳 Trees2Sym
 
-Tree2Equation is a research prototype for turning trained LightGBM regression trees into human-readable equations. It has two complementary goals:
+Trees2Sym is a research prototype for turning trained LightGBM regression trees into human-readable equations. It has two complementary goals:
 
 1. Extract the exact piecewise-constant equation represented by a LightGBM booster.
 2. Distill that tree teacher into compact symbolic candidates such as `m*a`, `I*R`, or `q1*q2/r**2` when the tree behavior supports that structure.
